@@ -15,19 +15,10 @@ I am a young french programmer
 
 ## 👥 Connect With Me
 <p>
-<a href="https://twitter.com/gustoon"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
-<a href="https://www.youtube.com/c/gustoon2"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
-</p>
-
-## 🌟 Github Badges
-<p>
-</p>
-
-## 🏆 GitHub Trophies
-
-<p><img src="https://github-profile-trophy.vercel.app/?username=Gustoon">
+<a href="https://discordapp.com/users/1154064903695511663"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
+<a href="https://www.youtube.com/c/Gustoon2"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
 </p>
 
 ## 📊 Github Status
 
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gustoon&layout=compact"><p>
+<p><img src="https://github-stats-extended.vercel.app/api/top-langs?username=Gustoon&layout=compact&langs_count=6&theme=vision-friendly-dark"><p>

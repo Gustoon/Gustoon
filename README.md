@@ -1,24 +1,59 @@
-# Hi there 👋, My name is Gustoon
+# Hi there 👋, I'm Gustoon!
 
-I am a young french programmer
+💻 I'm a young French programmer passionate about programming, technology and creating things.
 
-## 💫 Liitle Bit More About Me
-<p>I regularly write articles on <a href="gustoon.github.io">my website</a></p>
+## 💫 A Little Bit More About Me
+
+- 🇫🇷 I'm from France.
+- 📝 I regularly write articles on [my website](https://gustoon.github.io).
+- 🔧 I enjoy experimenting with electronics, microcontrollers and software development.
+- 🚀 Always working on new projects and learning new things!
 
 ## 💻 Skills
+
 <p>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" style="margin-bottom: 4px;" height="30px">
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" style="margin-bottom: 4px;" height="30px">
-<img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" style="margin-bottom: 4px;" height="30px">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" style="margin-bottom: 4px;" height="30px">
+<img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" height="30">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="30">
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" height="30">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="30">
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" height="30">
 </p>
+
+## 🚀 Projects
+
+I enjoy building all kinds of projects, including:
+
+- ⚡ Arduino & ESP32 electronics projects.
+- 🐍 Python applications and tools.
+- 🌐 Websites and web development.
+
+## 🌱 Currently Learning
+
+Always exploring new technologies, improving my programming skills and experimenting with new ideas!
 
 ## 👥 Connect With Me
+
 <p>
-<a href="https://discordapp.com/users/1154064903695511663"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
-<a href="https://www.youtube.com/c/Gustoon2"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" style="margin-bottom: 4px;" height="30px" target="_blank"></a>
+<a href="https://discordapp.com/users/1154064903695511663">
+<img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" height="30">
+</a>
+<a href="https://www.youtube.com/@Gustoon2?sub_confirmation=1">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="30">
+</a>
 </p>
 
-## 📊 Github Status
+## 📊 GitHub Status
 
-<p><img src="https://github-stats-extended.vercel.app/api/top-langs?username=Gustoon&layout=compact&langs_count=6&theme=vision-friendly-dark"><p>
+<p>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=Gustoon&layout=compact&langs_count=6&theme=vision-friendly-dark">
+</p>
+
+<p>
+<img src="https://github-readme-stats.vercel.app/api?username=Gustoon&show_icons=true&theme=vision-friendly-dark&hide_border=true">
+</p>
+
+---
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>

@@ -54,10 +54,6 @@ Always exploring new technologies, improving my programming skills and experimen
 <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Gustoon&layout=compact&langs_count=6&theme=vision-friendly-dark">
 </p>
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=Gustoon&show_icons=true&theme=vision-friendly-dark&hide_border=true">
-</p>
-
 ---
 
 <p align="center">
